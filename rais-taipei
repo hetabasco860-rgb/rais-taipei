@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RAIS Taipei｜Robert & Adam International School</title>
+  <meta name="description" content="RAIS Taipei — a joyful-rigorous IB World School. Admissions open for Grades 1–9 only." />
+  <style>
+    :root{
+      --bg:#ffffff;
+      --text:#0b0b0f;
+      --muted:#5a5a66;
+      --line:#ececf1;
+      --chip:#f6f6f8;
+      --btn:#0b0b0f;
+      --btnText:#ffffff;
+      --radius:18px;
+      --max:1040px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--text);
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI",
+                   "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, "Noto Sans TC", sans-serif;
+      letter-spacing: -0.01em;
+      line-height:1.55;
+    }
+    a{color:inherit; text-decoration:none}
+    .wrap{max-width:var(--max); margin:0 auto; padding:0 22px}
+    .nav{
+      position:sticky; top:0; backdrop-filter:saturate(180%) blur(16px);
+      background: rgba(255,255,255,0.75);
+      border-bottom:1px solid var(--line);
+      z-index:10;
+    }
+    .navInner{
+      display:flex; align-items:center; justify-content:space-between;
+      height:64px;
+    }
+    .brand{font-weight:700; letter-spacing:-0.02em}
+    .links{display:flex; gap:14px; font-size:14px; color:var(--muted)}
+    .links a{padding:8px 10px; border-radius:999px}
+    .links a:hover{background:var(--chip); color:var(--text)}
+    .hero{
+      padding:78px 0 56px;
+    }
+    .kicker{
+      display:inline-flex; gap:10px; align-items:center;
+      padding:8px 12px; border:1px solid var(--line); border-radius:999px;
+      color:var(--muted); font-size:13px;
+    }
+    h1{
+      margin:18px 0 12px;
+      font-size: clamp(34px, 5vw, 58px);
+      line-height:1.05;
+      letter-spacing:-0.03em;
+    }
+    .sub{
+      margin:0;
+      max-width: 78ch;
+      font-size: 16.5px;
+      color: var(--muted);
+    }
+    .ctaRow{margin-top:22px; display:flex; gap:12px; flex-wrap:wrap}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      padding:12px 16px; border-radius:14px;
+      border:1px solid var(--line);
+      font-weight:650; font-size:14px;
+    }
+    .btnPrimary{background:var(--btn); color:var(--btnText); border-color:transparent}
+    .btnPrimary:hover{opacity:0.92}
+    .btnGhost:hover{background:var(--chip)}
+    .section{
+      padding:56px 0;
+      border-top:1px solid var(--line);
+    }
+    .section h2{
+      margin:0 0 10px;
+      font-size: 24px;
+      letter-spacing:-0.02em;
+    }
+    .lead{margin:0; color:var(--muted); max-width: 92ch}
+    .grid{
+      margin-top:22px;
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap:14px;
+    }
+    .card{
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      padding:18px;
+      background:#fff;
+    }
+    .card h3{margin:0 0 8px; font-size:16px; letter-spacing:-0.01em}
+    .card p{margin:0; color:var(--muted); font-size:14.5px}
+    .span6{grid-column: span 12}
+    .span4{grid-column: span 12}
+    .span8{grid-column: span 12}
+    @media (min-width: 900px){
+      .span6{grid-column: span 6}
+      .span4{grid-column: span 4}
+      .span8{grid-column: span 8}
+    }
+    .twoCol{
+      display:grid; gap:14px;
+      grid-template-columns: 1fr;
+      margin-top:22px;
+    }
+    @media (min-width: 900px){
+      .twoCol{grid-template-columns: 1.1fr 0.9fr}
+    }
+    .facts li{margin:8px 0; color:var(--muted)}
+    footer{
+      padding:40px 0 56px;
+      border-top:1px solid var(--line);
+      color:var(--muted);
+      font-size:13px;
+    }
+    .mono{font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;}
+  </style>
+</head>
+
+<body>
+  <div class="nav">
+    <div class="wrap navInner">
+      <div class="brand">RAIS Taipei</div>
+      <div class="links">
+        <a href="#about">About｜關於</a>
+        <a href="#academics">Academics｜課程</a>
+        <a href="#admissions">Admissions｜招生</a>
+        <a href="#life">Life｜生活</a>
+        <a href="#results">Results｜成果</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="kicker">IB World School · Taipei · Since 2021</div>
+
+        <h1>
+          Robert &amp; Adam International School<br/>
+          <span style="color:#6b6b78;">臺北羅伯特和亞當國際學校</span>
+        </h1>
+
+        <p class="sub">
+          EN: A small, world-class school built for joyful rigor—where every student is known, challenged, and supported from Grade 1 to the IBDP Diploma.
+          <br/>
+          中：小而精、快樂與高標準並存——從 1 年級一路陪到 IBDP，每個孩子都被看見、被挑戰、也被照顧。
+        </p>
+
+        <div class="ctaRow">
+          <a class="btn btnPrimary" href="#admissions">Apply｜申請入學</a>
+          <a class="btn btnGhost" href="#about">Learn more｜了解更多</a>
+        </div>
+
+        <div class="grid" style="margin-top:34px;">
+          <div class="card span4">
+            <h3>Admissions｜招生</h3>
+            <p>EN: New students Grades 1–9 only.<br/>中：僅收 1–9 年級新生。</p>
+          </div>
+          <div class="card span4">
+            <h3>Continuation｜銜接</h3>
+            <p>EN: Grades 10–12 reserved for RAIS Grade 9 graduates.<br/>中：10–12 僅限本校 9 年級畢業銜接。</p>
+          </div>
+          <div class="card span4">
+            <h3>IBDP｜文憑</h3>
+            <p>EN: Full IBDP in Grades 11–12 with readiness in Grade 10.<br/>中：10 年級準備，11–12 正式 IBDP。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="wrap">
+        <h2>About RAIS｜關於 RAIS</h2>
+        <p class="lead">
+          EN: Founded in 2021 by Robert Red (USA) and Adam Allen Timothy (Canada), RAIS is built on one belief:
+          students learn best when they feel safe, seen, and genuinely excited to come to school.
+          <br/>
+          中：由美國的 Robert Red 與加拿大的 Adam Allen Timothy 於 2021 年創立。我們相信：被理解與被支持的孩子，才會真正把學習變成自我驅動。
+        </p>
+
+        <div class="twoCol">
+          <div class="card">
+            <h3>Positioning｜定位</h3>
+            <p>
+              EN: Joyful rigor, small community, strong writing &amp; inquiry pipeline, and early university readiness.
+              <br/>
+              中：快樂與高標準並存、小型社群、高強度寫作與探究訓練、升學素養提早布局。
+            </p>
+          </div>
+          <div class="card">
+            <h3>Quick Facts｜重點</h3>
+            <ul class="facts">
+              <li>Location｜地點：Taipei, Taiwan｜臺北</li>
+              <li>Founded｜創立：2021</li>
+              <li>Founders｜創辦人：Robert Red / Adam Allen Timothy</li>
+              <li class="mono">Policy: No direct entry to Grades 10–12</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="academics" class="section">
+      <div class="wrap">
+        <h2>Academics｜課程</h2>
+        <p class="lead">
+          EN: A coherent pathway from early literacy to DP-level thinking—so students enter IBDP prepared, not surprised.
+          <br/>
+          中：從小學素養一路鋪到 DP 思維，讓學生進 IBDP 是「準備好」而不是「被嚇到」。
+        </p>
+
+        <div class="grid">
+          <div class="card span6">
+            <h3>Grades 1–5｜小學（Foundation Years）</h3>
+            <p>EN: Literacy + numeracy + inquiry projects; bilingual academic language foundations.<br/>中：閱讀寫作、數學推理、探究專題；雙語學術語言打底。</p>
+          </div>
+          <div class="card span6">
+            <h3>Grades 6–8｜國中前段（Bridge Years）</h3>
+            <p>EN: Lab routines, debate &amp; rhetoric, writing-to-think, and study systems.<br/>中：實驗習慣、辯論修辭、寫作思考、學習系統。</p>
+          </div>
+          <div class="card span6">
+            <h3>Grade 9｜Pre-DP Capstone</h3>
+            <p>EN: Research capstone, timed writing benchmarks, academic integrity certification.<br/>中：研究型專題、限時寫作檢核、學術誠信訓練。</p>
+          </div>
+          <div class="card span6">
+            <h3>Grades 10–12｜DP Pathway</h3>
+            <p>EN: Grade 10 readiness; full IBDP in Grades 11–12, plus subject clinics and advisory support.<br/>中：10 年級準備；11–12 正式 IBDP，搭配學科診所與導師支持。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="admissions" class="section">
+      <div class="wrap">
+        <h2>Admissions｜招生（最重要規則）</h2>
+        <p class="lead">
+          EN: RAIS admits new students from Grade 1 to Grade 9 only. Direct entry to Grades 10–12 is not offered.
+          <br/>
+          中：RAIS 僅收 1–9 年級新生；10–12 不開放外部直接入學，必須由本校 9 年級畢業銜接。
+        </p>
+
+        <div class="grid">
+          <div class="card span8">
+            <h3>Why this policy?｜為什麼這樣做？</h3>
+            <p>
+              EN: The IBDP is intense. We protect fairness and wellbeing by ensuring every DP student shares the same preparation and community support.
+              <br/>
+              中：IBDP 強度很高。這個制度確保每位 DP 學生都有相同準備與社群支持，也更公平、更穩定。
+            </p>
+          </div>
+          <div class="card span4">
+            <h3>Steps｜流程</h3>
+            <p>Inquiry → Visit/Interview → Academic Snapshot → Family Conversation → Offer</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="life" class="section">
+      <div class="wrap">
+        <h2>Student Life｜學生生活</h2>
+        <p class="lead">
+          EN: Happiness is designed: advisory, clear rules, balanced workload, and Houses that celebrate service, arts, athletics, and kindness.
+          <br/>
+          中：快樂是被設計出來的：導師制度、清楚規範、合理作業量、House 制度鼓勵服務與善意。
+        </p>
+      </div>
+    </section>
+
+    <section id="results" class="section">
+      <div class="wrap">
+        <h2>Results｜成果</h2>
+        <p class="lead">
+          EN: First graduating cohort: 31/31 students received offers from Top 50 global and Top 30 U.S. universities.
+          28 students earned Ivy League admissions, including Harvard (3), MIT (2), Caltech (1), and Princeton (3).
+          <br/>
+          中：第一屆畢業班 31/31 全員錄取全球前 50 / 美國前 30；28 人獲常春藤錄取（哈佛 3、MIT 2、加州理工 1、普林斯頓 3）。
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div>© RAIS Taipei — Robert &amp; Adam International School (Concept Draft)</div>
+      <div style="margin-top:6px;">EN: Replace placeholders with real contact details before publishing. 中：上線前請換成你的真實聯絡資訊。</div>
+    </div>
+  </footer>
+</body>
+</html>
